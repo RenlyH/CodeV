@@ -1,0 +1,11 @@
+# Required dependencies for CodeV agent training
+# Install with: pip install -r requirements_codev.txt
+
+gymnasium
+playwright
+math_verify
+scikit-learn
+scikit-image
+seaborn
+scipy
+huggingface_hub[cli]
